@@ -27,7 +27,7 @@
     "reactstrap": "^8.8.1",
     "rimraf": "^3.0.2",
     "showdown": "^1.9.1",
-    "twilio": "^3.54.2"
+    "twilio": "^6.4.1"
   },
   "devDependencies": {},
   "eslintConfig": {
